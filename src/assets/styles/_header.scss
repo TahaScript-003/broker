@@ -1,0 +1,28 @@
+@import './css-variables';
+
+// Main Header Styles
+header.header {
+    color: var(--quaternary-color);
+    font-size: $sm-font;
+
+    .action-btns {
+        button {
+            border: none;
+            font-size: $base-font;
+            font-weight: 600;
+            background-color: var(--secondary-color);
+            color: black;
+
+            &:hover {
+                background-color: var(--secondary-color) !important;
+            }
+        }
+        .ant-switch{
+            margin-top: 5px;
+            .ant-switch-inner {
+                background-image: linear-gradient(to left, var(--primary-color), var(--secondary-color), var(--tertiary-color));
+            }
+        }
+    }
+    
+}

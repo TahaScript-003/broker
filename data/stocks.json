@@ -1,0 +1,106 @@
+{
+    "stocks": [
+        {
+            "id": 1,
+            "category": "crypto",
+            "items": [
+                {
+                    "id":100,
+                    "symbol": "BTC/USDT",
+                    "name": "Bitcoin",
+                    "price": 60500.50,
+                    "change24h": 2.3
+                },
+                {
+                    "id":101,
+                    "symbol": "ETH/USDT",
+                    "name":"Etherium",
+                    "price": 3000.50 ,
+                    "change24h": 1.8
+                },
+                {
+                    "id":102,
+                    "symbol": "SOL/USDT",
+                    "name":"SOL",
+                    "price": 150.20,
+                    "change24h": 5.3
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "category": "forex",
+            "items": [
+                {
+                    "id":200,
+                    "symbol": "EUR/USD",
+                    "name":"EURO",
+                    "price": 1.0850,
+                    "change24h": 5.2
+                },
+                {
+                    "id":201,
+                    "symbol": "GBP/USD",
+                    "name":"Pound",
+                    "price": 1.2650,
+                    "change24h": -0.5
+                },
+                {
+                    "id":202,
+                    "symbol": "USD/JPY",
+                    "name":"Dollar",
+                    "price": 135.20,
+                    "change24h": 0.8
+                }
+            ]
+        },
+        {
+            "id":3,
+            "category":"indices",
+            "items":[
+                {
+                    "id": 300,
+                    "symbol": "SPX",
+                    "name": "S&P 500",
+                    "price": 4500.75,
+                    "change24h": 0.8,
+                    "points": 36.50
+                  },
+                  {
+                    "id": 301,
+                    "symbol": "NDX",
+                    "name": "Nasdaq 100",
+                    "price": 15200.30,
+                    "change24h": 1.2,
+                    "points": 42.75
+                  }
+            ]
+        },
+        {
+            "id":4,
+            "category":"commidities",
+            "items":[
+                {
+                    "id": 400,
+                    "symbol": "XAU/USD",
+                    "name": "Gold",
+                    "price": 1950.40,
+                    "change24h": 0.5,
+                    "unit": "per ounce"
+                },
+                {
+                    "id": 401,
+                    "symbol": "CL-OIL",
+                    "name": "Crude Oil",
+                    "price": 78.30,
+                    "change24h": -1.2,
+                    "unit": "per barrel"
+                }
+            ]
+        }
+    ]
+  }
+
+
+  
+    

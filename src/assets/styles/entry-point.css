@@ -1,0 +1,576 @@
+:root {
+  --primary-color: #F6F1F1;
+  --primary-color-B: #D5E5D5;
+  --secondary-color: #AFD3E2;
+  --tertiary-color: #19A7CE;
+  --quaternary-color: #146C94;
+}
+
+[data-theme=dark] {
+  --primary-color: #1B262C;
+  --primary-color-B: #1A2130;
+  --secondary-color: #0F4C75;
+  --tertiary-color: #3282B8;
+  --quaternary-color: #BBE1FA;
+}
+
+:root {
+  --primary-color: #F6F1F1;
+  --primary-color-B: #D5E5D5;
+  --secondary-color: #AFD3E2;
+  --tertiary-color: #19A7CE;
+  --quaternary-color: #146C94;
+}
+
+[data-theme=dark] {
+  --primary-color: #1B262C;
+  --primary-color-B: #1A2130;
+  --secondary-color: #0F4C75;
+  --tertiary-color: #3282B8;
+  --quaternary-color: #BBE1FA;
+}
+
+* {
+  font-family: "Montserrat";
+}
+
+@font-face {
+  font-family: "Montserrat";
+  src: url(../fonts/Montserrat-VariableFont_wght.ttf);
+}
+.loading {
+  background-color: var(--primary-color);
+}
+.loading img {
+  animation: logo 1000ms infinite;
+  animation-timing-function: linear;
+}
+@keyframes logo {
+  0% {
+    transform: rotate(0);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.main-layout {
+  overflow: hidden;
+  background-color: var(--primary-color);
+}
+
+.home-page section:nth-child(even) {
+  background-color: var(--primary-color-B) !important;
+}
+
+#scroll-indicator {
+  transform: scaleX(0);
+  transform-origin: 0% 50% 0px;
+  position: fixed;
+  top: 0px;
+  left: 0px;
+  right: 0px;
+  height: 10px;
+  background-color: var(--secondary-color) !important;
+  z-index: 1000;
+}
+
+.hero .hero-content h1 {
+  color: var(--quaternary-color);
+  font-size: 2.5rem;
+  font-weight: 800;
+}
+.hero .hero-content h3 {
+  color: var(--tertiary-color);
+  font-size: 1.75rem;
+}
+.hero .hero-content .hero-btns button {
+  font-size: 1rem;
+  font-weight: 600;
+}
+.hero .hero-content .hero-btns button:first-child {
+  border: none;
+  background-color: var(--secondary-color);
+  color: black;
+}
+.hero .hero-content .hero-btns button:first-child:hover {
+  color: var(--tertiary-color);
+}
+.hero .hero-content .hero-btns button:last-child {
+  border: 2px solid var(--secondary-color);
+  background-color: inherit;
+  color: black;
+}
+.hero .hero-content .hero-btns button:last-child:hover {
+  color: var(--tertiary-color);
+}
+.hero .coin img {
+  animation: coin 5s infinite;
+}
+@keyframes coin {
+  0% {
+    transform: rotate(0);
+  }
+  50% {
+    transform: rotate(180deg);
+  }
+  100% {
+    transform: rotate(0);
+  }
+}
+
+.marquee .container {
+  overflow: hidden;
+  white-space: nowrap;
+  animation: marquee 15s linear infinite;
+}
+.marquee .container .ant-card {
+  background-color: transparent;
+  border: 1px solid var(--secondary-color);
+  border-radius: unset !important;
+}
+.marquee .container .ant-card .ant-card-body {
+  padding: 8px !important;
+}
+.marquee .container .ant-card .ant-card-body .card-top h2 {
+  color: var(--quaternary-color);
+  font-size: 1rem;
+  font-weight: 500;
+}
+.marquee .container .ant-card .ant-card-body .card-top p {
+  color: var(--tertiary-color);
+}
+.marquee .container .ant-card .ant-card-body .ant-statistic-title {
+  color: var(--quaternary-color);
+}
+.marquee .container .ant-card .ant-card-body .ant-statistic-content span {
+  color: var(--tertiary-color);
+}
+@keyframes marquee {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(-100%);
+  }
+}
+
+.features h2 {
+  color: var(--quaternary-color);
+  font-size: 2.5rem;
+  font-weight: 800;
+}
+.features h3 {
+  color: var(--tertiary-color);
+  font-size: 1.25rem;
+}
+.features .features-content .ant-statistic .ant-statistic-title {
+  color: var(--quaternary-color);
+  font-size: 1.25rem;
+}
+.features .features-content .ant-statistic .ant-statistic-content-value span {
+  color: var(--tertiary-color);
+  font-size: 1.75rem;
+  font-weight: 600;
+}
+
+.roadmap h2 {
+  color: var(--quaternary-color);
+  font-size: 2.5rem;
+  font-weight: 800;
+}
+.roadmap .ant-timeline-item .ant-timeline-item-head {
+  transform: scale(2);
+  background-color: transparent;
+}
+.roadmap .ant-timeline-item .ant-timeline-item-tail {
+  background-color: var(--primary-color);
+}
+.roadmap .ant-timeline-item .ant-timeline-item-content div {
+  padding: 1rem;
+  border-radius: 5px;
+  background-image: linear-gradient(to right, var(--secondary-color), var(--primary-color));
+}
+.roadmap .ant-timeline-item .ant-timeline-item-content div h3 {
+  font-size: 2rem;
+  color: var(--tertiary-color);
+}
+.roadmap .ant-timeline-item .ant-timeline-item-content div p {
+  font-size: 1.5rem;
+  color: var(--quaternary-color);
+}
+.roadmap .ant-timeline-item:nth-child(even) .ant-timeline-item-content div {
+  background-image: linear-gradient(to left, var(--secondary-color), var(--primary-color));
+}
+
+.main-stocks .stocks-content img {
+  filter: opacity(0.6);
+}
+.main-stocks .stocks-content .stocks-desc h2 {
+  color: var(--quaternary-color);
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+.main-stocks .stocks-content .stocks-desc p {
+  color: var(--tertiary-color);
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+.main-stocks .ant-tabs .ant-tabs-tab-btn {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--quaternary-color);
+}
+.main-stocks .ant-tabs .ant-tabs-nav::before {
+  border-bottom: 2px solid var(--secondary-color) !important;
+}
+.main-stocks .ant-table-content {
+  margin-block: 2rem;
+}
+.main-stocks .ant-table-content table thead th {
+  font-size: 1rem;
+  background-color: var(--primary-color-B);
+  color: var(--quaternary-color);
+  border: 1.5px solid var(--secondary-color) !important;
+}
+.main-stocks .ant-table-content table thead th::before, .main-stocks .ant-table-content table thead th::after {
+  all: unset !important;
+}
+.main-stocks .ant-table-content table tbody tr td {
+  font-size: 1rem;
+  font-weight: 500;
+  background-color: var(--primary-color-B);
+  border: 1.5px solid var(--secondary-color) !important;
+  color: var(--tertiary-color);
+}
+.main-stocks .ant-table-content table tbody tr td:hover {
+  background-color: var(--secondary-color) !important;
+}
+
+.articles-section h2 {
+  color: var(--quaternary-color);
+  font-size: 2.5rem;
+  font-weight: 800;
+}
+.articles-section .swiper {
+  width: 100%;
+  height: 100%;
+}
+.articles-section .swiper .swiper-slide {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.articles-section .swiper .swiper-slide .ant-card {
+  background-color: var(--primary-color);
+  border: none;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 24rem;
+}
+.articles-section .swiper .swiper-slide .ant-card .ant-card-actions {
+  background-color: var(--primary-color);
+}
+.articles-section .swiper .swiper-slide .ant-card .ant-card-actions li span p {
+  color: var(--quaternary-color);
+  font-size: x-small;
+}
+.articles-section .swiper .swiper-slide .ant-card .ant-card-meta-description {
+  color: var(--quaternary-color);
+}
+.articles-section .swiper .swiper-slide .ant-card .ant-card-meta-title {
+  color: var(--tertiary-color);
+}
+
+.login-page {
+  background-color: var(--primary-color);
+}
+.login-page .login-form {
+  box-shadow: 0 0 2px var(--tertiary-color);
+  border-radius: 7px;
+}
+.login-page .login-form form h2 {
+  color: var(--quaternary-color);
+  font-size: 2rem;
+  font-weight: 600;
+}
+.login-page .login-form form .ant-input-affix-wrapper {
+  background-color: var(--primary-color);
+  border: 1px solid var(--tertiary-color);
+}
+.login-page .login-form form .ant-input-affix-wrapper input::-moz-placeholder {
+  color: var(--secondary-color);
+}
+.login-page .login-form form .ant-input-affix-wrapper input::placeholder {
+  color: var(--secondary-color);
+}
+.login-page .login-form form .ant-checkbox-label {
+  color: var(--secondary-color);
+}
+.login-page .login-form form button {
+  background-color: var(--tertiary-color);
+  margin-bottom: 5px;
+}
+
+.register-page {
+  background-color: var(--primary-color);
+}
+.register-page .register-form {
+  box-shadow: 0 0 2px var(--tertiary-color);
+  border-radius: 7px;
+}
+.register-page .register-form form h2 {
+  color: var(--quaternary-color);
+  font-size: 2rem;
+  font-weight: 600;
+}
+.register-page .register-form form .ant-form-item-control-input .ant-input-outlined {
+  background-color: var(--primary-color);
+  border: 1px solid var(--tertiary-color);
+}
+.register-page .register-form form .ant-form-item-control-input .ant-input-outlined input::-moz-placeholder {
+  color: var(--secondary-color);
+}
+.register-page .register-form form .ant-form-item-control-input .ant-input-outlined input::placeholder {
+  color: var(--secondary-color);
+}
+.register-page .register-form form .ant-form-item-control-input button {
+  background-color: var(--tertiary-color);
+  margin-bottom: 5px;
+}
+
+.contact-page .contact-form form input,
+.contact-page .contact-form form textarea {
+  background-color: var(--primary-color);
+  border: 1px solid var(--secondary-color);
+}
+.contact-page .contact-form form input:focus, .contact-page .contact-form form input:hover,
+.contact-page .contact-form form textarea:focus,
+.contact-page .contact-form form textarea:hover {
+  background-color: inherit;
+}
+.contact-page .contact-form form textarea {
+  height: 8rem;
+}
+.contact-page .contact-form form label {
+  color: var(--tertiary-color) !important;
+  font-size: 1.25rem !important;
+}
+.contact-page .contact-form form button {
+  font-size: 1rem;
+  font-weight: 600;
+  background-color: var(--secondary-color);
+}
+.contact-page .contact-info h2 {
+  color: var(--quaternary-color);
+  font-size: 2rem;
+  font-weight: 600;
+}
+.contact-page .contact-info p {
+  color: var(--tertiary-color);
+  font-size: 1rem;
+}
+.contact-page .contact-info .social-media span {
+  color: var(--quaternary-color);
+}
+.contact-page .contact-info .ant-list .ant-list-item-meta-avatar span {
+  font-size: 1.5rem;
+  color: var(--tertiary-color);
+}
+.contact-page .contact-info .ant-list .ant-list-item-meta-content .ant-list-item-meta-title a {
+  color: var(--quaternary-color);
+  font-size: 1.25rem;
+}
+.contact-page .contact-info .ant-list .ant-list-item-meta-content .ant-list-item-meta-description {
+  color: var(--tertiary-color);
+  font-size: 1rem;
+}
+
+.faq-page .container .faq-img {
+  background-image: url(../images/faq.png);
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-position: center;
+  opacity: 0.7;
+}
+.faq-page .container .category-btns button {
+  background-color: var(--secondary-color);
+  font-size: 1.25rem;
+  font-weight: 600;
+  border: none;
+}
+.faq-page .container .ant-tabs {
+  border-radius: 6px;
+  padding: 1rem;
+}
+.faq-page .container .ant-tabs .ant-tabs-tab-btn {
+  color: var(--quaternary-color);
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+.faq-page .container .ant-collapse {
+  border: 2px solid Var(--secondary-color);
+}
+.faq-page .container .ant-collapse .ant-collapse-header-text,
+.faq-page .container .ant-collapse .ant-collapse-expand-icon {
+  color: var(--tertiary-color);
+}
+.faq-page .container .ant-collapse .ant-collapse-content {
+  background-color: var(--primary-color);
+  color: var(--quaternary-color);
+}
+
+.ant-drawer-content .ham-nav ul.ham-nav-list li {
+  padding: 0.5rem;
+}
+.ant-drawer-content .ham-nav ul.ham-nav-list hr {
+  color: var(--tertiary-color);
+}
+
+:root {
+  --primary-color: #F6F1F1;
+  --primary-color-B: #D5E5D5;
+  --secondary-color: #AFD3E2;
+  --tertiary-color: #19A7CE;
+  --quaternary-color: #146C94;
+}
+
+[data-theme=dark] {
+  --primary-color: #1B262C;
+  --primary-color-B: #1A2130;
+  --secondary-color: #0F4C75;
+  --tertiary-color: #3282B8;
+  --quaternary-color: #BBE1FA;
+}
+
+.panel-layout .ant-layout-sider {
+  background-color: var(--primary-color);
+}
+.panel-layout .ant-layout-sider ul.ant-menu {
+  background-color: var(--primary-color);
+}
+.panel-layout .ant-layout-sider ul.ant-menu li span,
+.panel-layout .ant-layout-sider ul.ant-menu li i {
+  color: var(--quantary-color);
+}
+.panel-layout .ant-layout-sider ul.ant-menu .ant-menu-item-selected {
+  background-color: var(--secondary-color);
+}
+
+.ant-dropdown .ant-dropdown-menu li:last-child {
+  box-shadow: 0 -1px 1px lightgray;
+}
+
+.panel-bottombar {
+  box-shadow: 0 -1px 2px lightgray;
+}
+.panel-bottombar .trade-btns button:first-child {
+  background-color: var(--secondary-color);
+  font-weight: 600;
+  color: var(--quaternary-color);
+}
+.panel-bottombar .trade-btns button:last-child {
+  background-color: var(--primary-color);
+  font-weight: 600;
+  color: var(--quaternary-color);
+}
+
+[data-chart-source-type="Ant Design Charts"] {
+  height: 85% !important;
+}
+
+.trade-volume input {
+  border: 1px solid lightgray;
+  height: 2rem;
+  border-radius: 5px;
+}
+
+:root {
+  --primary-color: #F6F1F1;
+  --primary-color-B: #D5E5D5;
+  --secondary-color: #AFD3E2;
+  --tertiary-color: #19A7CE;
+  --quaternary-color: #146C94;
+}
+
+[data-theme=dark] {
+  --primary-color: #1B262C;
+  --primary-color-B: #1A2130;
+  --secondary-color: #0F4C75;
+  --tertiary-color: #3282B8;
+  --quaternary-color: #BBE1FA;
+}
+
+header.header {
+  color: var(--quaternary-color);
+  font-size: 1.25rem;
+}
+header.header .action-btns button {
+  border: none;
+  font-size: 1rem;
+  font-weight: 600;
+  background-color: var(--secondary-color);
+  color: black;
+}
+header.header .action-btns button:hover {
+  background-color: var(--secondary-color) !important;
+}
+header.header .action-btns .ant-switch {
+  margin-top: 5px;
+}
+header.header .action-btns .ant-switch .ant-switch-inner {
+  background-image: linear-gradient(to left, var(--primary-color), var(--secondary-color), var(--tertiary-color));
+}
+
+:root {
+  --primary-color: #F6F1F1;
+  --primary-color-B: #D5E5D5;
+  --secondary-color: #AFD3E2;
+  --tertiary-color: #19A7CE;
+  --quaternary-color: #146C94;
+}
+
+[data-theme=dark] {
+  --primary-color: #1B262C;
+  --primary-color-B: #1A2130;
+  --secondary-color: #0F4C75;
+  --tertiary-color: #3282B8;
+  --quaternary-color: #BBE1FA;
+}
+
+footer.footer .footer-top .description p {
+  color: var(--quantary-color);
+  font-size: 1rem;
+  font-weight: 600;
+}
+footer.footer .footer-top .description button {
+  background-color: transparent;
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--teritary-color);
+  border: 1px solid var(--teritary-color);
+}
+footer.footer .footer-top .description button img {
+  width: 1.5rem;
+}
+footer.footer .footer-top ul h2 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--teritary-color);
+}
+footer.footer .footer-top ul li a {
+  font-size: 1rem;
+  color: var(--quantary-color);
+}
+footer.footer .footer-bottom {
+  border-top: 1px solid var(--secondary-color);
+}
+footer.footer .footer-bottom .copy-right {
+  font-size: 1rem;
+  color: var(--teritary-color);
+}
+footer.footer .footer-bottom .social-media span {
+  font-size: 2rem;
+  color: var(--teritary-color);
+}/*# sourceMappingURL=entry-point.css.map */

@@ -1,0 +1,69 @@
+@import './css-variables';
+
+// Panel Layout Styles
+.panel-layout {
+
+    // Sider Styles 
+    .ant-layout-sider {
+        background-color: var(--primary-color);
+
+        ul.ant-menu {
+            background-color: var(--primary-color);
+
+            li {
+
+                span,
+                i {
+                    color: var(--quantary-color);
+                }
+            }
+
+            .ant-menu-item-selected {
+                background-color: var(--secondary-color);
+            }
+        }
+    }
+}
+
+// Dropdown 
+.ant-dropdown {
+    .ant-dropdown-menu {
+        li:last-child {
+            box-shadow: 0 -1px 1px lightgray;
+        }
+    }
+}
+
+// Panel Bottombar Styles
+.panel-bottombar {
+    box-shadow: 0 -1px 2px lightgray;
+
+    .trade-btns {
+        button {
+            &:first-child {
+                background-color: var(--secondary-color);
+                font-weight: 600;
+                color: var(--quaternary-color);
+            }
+
+            &:last-child {
+                background-color: var(--primary-color);
+                font-weight: 600;
+                color: var(--quaternary-color);
+            }
+        }
+    }
+}
+
+[data-chart-source-type="Ant Design Charts"] {
+    height: 85% !important;
+}
+
+.trade-volume{
+    input{
+        border: 1px solid lightgray;
+        height: 2rem;
+        border-radius: 5px;
+    }
+}
+

@@ -1,0 +1,232 @@
+{
+    "faqscategories": [
+      {
+        "id": 1,
+        "name": "Panel",
+        "tabs": [
+          {
+            "id": 10,
+            "title": "Verification",
+            "faqs": [
+              {
+                "id": 100,
+                "question": "How should I learn about the reason for the rejection of my verification?",
+                "answer": "Go to the \"User Panel,\" then the \"Profile\" section, and after that, the \"Verification\" section. View your status; if it is rejected, you will see the reason in the same place. The reason for your verification rejection will also be sent to your email."
+              },
+              {
+                "id": 101,
+                "question": "I get an error when uploading my ID, what should I do?",
+                "answer": "Please note that the image must be uploaded as JPG, and the size should not exceed 10 MB. Don't scan the cards. Using a mobile phone, take a photo of your documents. Provide appropriate light, and don't use the flash of the phone."
+              },
+              {
+                "id": 102,
+                "question": "How should I know my profile has been verified?",
+                "answer": "Log in to the \"User Panel,\" then the \"Profile\" section, and again the \"Profile\" icon. The \"Profile Has Been Verified\" option should be visible with a green tick. Also, the verification result will be sent to your email."
+              },
+              {
+                "id": 103,
+                "question": "How long does verification take?",
+                "answer": "Verification typically takes 1-3 business days. During peak times it may take slightly longer."
+              }
+            ]
+          },
+          {
+            "id": 20,
+            "title": "Register",
+            "faqs": [
+              {
+                "id": 200,
+                "question": "How to register in Aron Market?",
+                "answer": "Registering using the website: Enter to the website: https://client.arongroups.co/fa/register/."
+              },
+              {
+                "id": 201,
+                "question": "What are the password requirements?",
+                "answer": "The password must have at least 12 characters and contain at least one uppercase English letter, one lowercase letter, and numbers."
+              },
+              {
+                "id": 202,
+                "question": "Can I change my registered email address?",
+                "answer": "For security reasons, you cannot change your registered email address. You would need to create a new account with the new email."
+              }
+            ]
+          },
+          {
+            "id": 30,
+            "title": "Errors",
+            "faqs": [
+              {
+                "id": 300,
+                "question": "Why some withdrawal option are not Active?",
+                "answer": "Some withdrawal options may be temporarily unavailable due to maintenance or security updates. Please check back later or contact support for more information."
+              },
+              {
+                "id": 301,
+                "question": "Why the \"continue\" key is disabled for me when registering a withdrawal/deposit?",
+                "answer": "The continue button will be enabled once all required fields are properly filled. Please check that all information is correct and complete."
+              },
+              {
+                "id": 302,
+                "question": "Why does the invalid account error appear on Metatrader?",
+                "answer": "This error usually occurs when the login credentials are incorrect or the account has been deactivated. Please verify your details or contact support."
+              },
+              {
+                "id": 303,
+                "question": "What should I do if I get a \"session expired\" error?",
+                "answer": "This typically means you need to log in again. Clear your browser cache and cookies, then try logging in again."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "name": "Deposit & Withdrawal",
+        "tabs": [
+          {
+            "id": 40,
+            "title": "Deposit",
+            "faqs": [
+              {
+                "id": 400,
+                "question": "What is the minimum deposit amount?",
+                "answer": "The minimum deposit amounts for each platform are as follows: - Ziraat Bank: $50 - Toman Platform: 1 million tomans (for deposits over 100 million tomans, contact support first) - Iraq Exchange (Dollar): $200 - Other methods: $25"
+              },
+              {
+                "id": 401,
+                "question": "Do you have to pay a fee to deposit?",
+                "answer": "There are fees for the following methods, while others are free: Ziraat Bank: 3% fee (minimum $2)"
+              },
+              {
+                "id": 402,
+                "question": "How long does a deposit take to reflect in my account?",
+                "answer": "Most deposits are processed within 1-2 business hours. Cryptocurrency deposits may take longer during network congestion."
+              },
+              {
+                "id": 403,
+                "question": "Can I deposit from a third-party account?",
+                "answer": "For security reasons, we only accept deposits from accounts registered in your name. Third-party deposits will be rejected."
+              }
+            ]
+          },
+          {
+            "id": 50,
+            "title": "Withdrawal",
+            "faqs": [
+              {
+                "id": 500,
+                "question": "What withdrawal methods can I use?",
+                "answer": "You can withdraw funds using methods like IRT Exchange, Iraq Dollar Exchange, Tether on the TRC20 and BEP20 (BSC) network."
+              },
+              {
+                "id": 501,
+                "question": "What is the minimum and maximum withdrawal amount?",
+                "answer": "IRT Exchange: 1 million to 100 million IRT. Tether (USDT): $20 to $15,000. Iraq Exchange: $100 to $3,000."
+              },
+              {
+                "id": 502,
+                "question": "How long do withdrawals take to process?",
+                "answer": "Withdrawals are typically processed within 24 hours on business days. Processing may take longer during weekends or holidays."
+              },
+              {
+                "id": 503,
+                "question": "Why was my withdrawal request rejected?",
+                "answer": "Withdrawals may be rejected if there are incomplete verification documents, suspicious activity, or insufficient funds after accounting for open positions."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 3,
+        "name": "Everything about deals",
+        "tabs": [
+          {
+            "id": 60,
+            "title": "Conclusion",
+            "faqs": [
+              {
+                "id": 600,
+                "question": "What is leverage?",
+                "answer": "Leverage is a powerful tool that empowers traders to borrow more credit from the broker, enabling them to trade in higher volumes and potentially increase their profits."
+              },
+              {
+                "id": 601,
+                "question": "If I have an open trade, how much of my balance can I withdraw?",
+                "answer": "The minimum Margin should be as follows to withdraw money: For all trading accounts: The minimum margin level is 100%. For ECN accounts: The minimum margin level is 10%."
+              },
+              {
+                "id": 602,
+                "question": "What is the difference between market and limit orders?",
+                "answer": "Market orders are executed immediately at current prices, while limit orders are executed only when the asset reaches your specified price."
+              }
+            ]
+          },
+          {
+            "id": 70,
+            "title": "Trades",
+            "faqs": [
+              {
+                "id": 700,
+                "question": "What are your trading hours?",
+                "answer": "Aron Markets is the first broker to offer IRT symbols on a global level in addition to international symbols. Traders can view the time of each symbol in the properties section in Metatrader, taking into account the GMT difference. All trades and times recorded in the user panel and Metatrader are in server time."
+              },
+              {
+                "id": 701,
+                "question": "Can you guarantee that my order will be executed at the selected price?",
+                "answer": "It will be executed immediately whenever the order reaches the Buy Limit, Buy Stop, Stop Loss, Take Profit, Sell Limit, and Sell Stop points. A trade is valid only at the current rate."
+              },
+              {
+                "id": 702,
+                "question": "What is slippage and when does it occur?",
+                "answer": "Slippage occurs when there is a difference between the expected price and the actual execution price, typically during periods of high volatility or low liquidity."
+              },
+              {
+                "id": 703,
+                "question": "How do I set stop-loss and take-profit orders?",
+                "answer": "You can set these orders when opening a new position or modify existing positions through your trading platform. These help manage risk and lock in profits."
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "Account Management",
+        "tabs": [
+          {
+            "id": 80,
+            "title": "Security",
+            "faqs": [
+              {
+                "id": 800,
+                "question": "How do I enable two-factor authentication?",
+                "answer": "Go to Account Settings > Security and follow the prompts to set up 2FA using an authenticator app or SMS."
+              },
+              {
+                "id": 801,
+                "question": "What should I do if I suspect unauthorized access?",
+                "answer": "Immediately change your password and enable 2FA if not already active. Contact our security team to report the incident."
+              }
+            ]
+          },
+          {
+            "id": 90,
+            "title": "Preferences",
+            "faqs": [
+              {
+                "id": 900,
+                "question": "How do I change my account currency?",
+                "answer": "Account currency cannot be changed after registration. You would need to open a new account with your preferred currency."
+              },
+              {
+                "id": 901,
+                "question": "Can I have multiple trading accounts?",
+                "answer": "Yes, you can open multiple accounts with different base currencies or account types."
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }

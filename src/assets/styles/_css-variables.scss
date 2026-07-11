@@ -1,0 +1,17 @@
+:root {
+  --primary-color: #F6F1F1;
+  --primary-color-B: #D5E5D5;
+  --secondary-color: #AFD3E2;
+  --tertiary-color: #19A7CE;
+  --quaternary-color: #146C94;
+}
+
+[data-theme="dark"] {
+  --primary-color: #1B262C;
+  --primary-color-B: #1A2130;
+  --secondary-color: #0F4C75;
+  --tertiary-color: #3282B8;
+  --quaternary-color: #BBE1FA;
+}
+
+

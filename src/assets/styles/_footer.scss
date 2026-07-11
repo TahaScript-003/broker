@@ -1,0 +1,48 @@
+@import './css-variables';
+
+// Main Footer Styles
+footer.footer {
+    .footer-top {
+        .description {
+            p {
+                color: var(--quantary-color);
+                font-size: $base-font;
+                font-weight: 600;
+            }
+            button {
+                background-color: transparent;
+                font-size: $base-font;
+                font-weight: 600;
+                color: var(--teritary-color);
+                border: 1px solid var(--teritary-color);
+                img {width: 1.5rem;}
+            }
+        }
+        ul {
+            h2 {
+                font-size: $sm-font;
+                font-weight: 600;
+                color: var(--teritary-color);
+            }
+            li {
+                a {
+                    font-size: $base-font;
+                    color: var(--quantary-color);
+                }
+            }
+        }
+    }
+    .footer-bottom {
+        border-top: 1px solid var(--secondary-color);
+        .copy-right {
+            font-size: $base-font;
+            color: var(--teritary-color);
+        }
+        .social-media {
+            span {
+                font-size: 2rem;
+                color: var(--teritary-color);
+            }
+        }
+    }
+}

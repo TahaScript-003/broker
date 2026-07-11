@@ -1,0 +1,513 @@
+@import './css-variables';
+* {
+    font-family: 'Montserrat';
+}
+// font
+@font-face {
+    font-family: 'Montserrat';
+    src: url(../fonts/Montserrat-VariableFont_wght.ttf);
+}
+
+// Loading Page Styles
+.loading {
+    background-color: var(--primary-color);
+    img {
+        animation: logo 1000ms infinite;
+        animation-timing-function: linear;
+        @keyframes logo {
+            0% {transform: rotate(0);}
+            100% {transform: rotate(360deg);}
+        }
+    }
+}
+
+// Main Layout Styles 
+.main-layout {
+    overflow: hidden;
+    background-color: var(--primary-color);
+
+}
+// Home Page Styles
+.home-page{
+    section {
+        &:nth-child(even) {
+            background-color: var(--primary-color-B) !important;
+        }
+    }
+}
+
+// Scroll Indicator
+#scroll-indicator{
+    transform: scaleX(0);
+    transform-origin: 0% 50% 0px;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    right: 0px;
+    height: 10px;
+    background-color: var(--secondary-color) !important;
+    z-index: 1000;
+}
+
+
+// Hero Section Styles
+.hero {
+    .hero-content {
+        h1 {
+            color: var(--quaternary-color);
+            font-size: $title-font;
+            font-weight: 800;
+        }
+        h3 {
+            color: var(--tertiary-color);
+            font-size: $sub-font;
+        }
+        .hero-btns {
+            button {
+                font-size: $base-font;
+                font-weight: 600;
+                &:first-child {
+                    border: none;
+                    background-color: var(--secondary-color);
+                    color: black;
+                    &:hover{color: var(--tertiary-color);}
+                }
+                &:last-child {
+                    border: 2px solid var(--secondary-color);
+                    background-color: inherit;
+                    color: black;
+                    &:hover{color: var(--tertiary-color);}
+                }
+            }
+        }
+    }
+
+    .coin {
+        img {
+            animation: coin 5s infinite;
+
+            @keyframes coin {
+                0% {
+                    transform: rotate(0);
+                }
+
+                50% {
+                    transform: rotate(180deg);
+                }
+
+                100% {
+                    transform: rotate(0);
+                }
+
+            }
+        }
+    }
+}
+
+// Marquee Section Styles
+.marquee {
+    .container {
+        overflow: hidden;
+        white-space: nowrap;
+        animation: marquee 15s linear infinite;
+        .ant-card {
+            background-color: transparent;
+            border: 1px solid var(--secondary-color);
+            border-radius: unset !important;
+            .ant-card-body {
+                padding: 8px !important;
+                .card-top {
+                    h2 {
+                        color: var(--quaternary-color);
+                        font-size: $base-font;
+                        font-weight: 500;
+                    }
+                    p {
+                        color: var(--tertiary-color);
+                    }
+
+                }
+                .ant-statistic-title{color: var(--quaternary-color);}
+                .ant-statistic-content{
+                    span{color: var(--tertiary-color);}
+                }
+
+            }
+        }
+        // Animation
+        @keyframes marquee {
+            from {transform: translateX(100%);}
+            to {transform: translateX(-100%);}
+        }
+    }
+}
+
+
+// Features Section Styles
+.features { 
+    h2 {
+        color: var(--quaternary-color);
+        font-size: $title-font;
+        font-weight: 800;
+    }
+    h3 {
+        color: var(--tertiary-color);
+        font-size: $sm-font;
+    }
+    .features-content {
+        .ant-statistic {
+            .ant-statistic-title {
+                color: var(--quaternary-color);
+                font-size: $sm-font;
+            }
+            .ant-statistic-content-value {
+                span {
+                    color: var(--tertiary-color);
+                    font-size: $sub-font;
+                    font-weight: 600;
+                }
+            }
+        }
+    }
+}
+
+
+// Roadmap Section Styles
+.roadmap {
+    h2 {
+        color: var(--quaternary-color);
+        font-size: $title-font;
+        font-weight: 800;
+    }
+    .ant-timeline-item {
+        .ant-timeline-item-head {
+            transform: scale(2);
+            background-color: transparent;
+        }
+        .ant-timeline-item-tail {background-color: var(--primary-color);}
+        .ant-timeline-item-content {
+            div {
+                padding: 1rem;
+                border-radius: 5px;
+                background-image: linear-gradient(to right, var(--secondary-color), var(--primary-color));
+                h3 {
+                    font-size: $main-font;
+                    color: var(--tertiary-color);
+                }
+                p {
+                    font-size: $card-font;
+                    color: var(--quaternary-color);
+                }
+            }
+        }
+        &:nth-child(even) .ant-timeline-item-content {
+            div {background-image: linear-gradient(to left, var(--secondary-color), var(--primary-color));}
+        }
+    }
+}
+
+// Main Stocks Styles
+.main-stocks {
+    .stocks-content {
+        img {filter: opacity(0.6);}
+        .stocks-desc {
+            h2 {
+                color: var(--quaternary-color);
+                font-size: $title-font;
+                font-weight: 700;
+            }
+            p {
+                color: var(--tertiary-color);
+                font-size: $card-font;
+                font-weight: 500;
+            }
+        }
+    }
+    // Tabs
+    .ant-tabs {
+        .ant-tabs-tab-btn {
+            font-size: $card-font;
+            font-weight: 600;
+            color: var(--quaternary-color);
+        }
+        .ant-tabs-nav::before {
+            border-bottom: 2px solid var(--secondary-color) !important;
+        }
+    }
+    // Tables
+    .ant-table-content {
+        margin-block: 2rem;
+        table {
+            thead {
+                th {
+                    font-size: $base-font;
+                    background-color: var(--primary-color-B);
+                    color: var(--quaternary-color);
+                    border: 1.5px solid var(--secondary-color) !important;
+                    &::before,
+                    &::after {
+                        all: unset !important;
+                    }
+                }
+            }
+            tbody {
+                tr {
+                    td {
+                        font-size: $base-font;
+                        font-weight: 500;
+                        background-color: var(--primary-color-B);
+                        border: 1.5px solid var(--secondary-color) !important;
+                        color: var(--tertiary-color);
+
+                        &:hover {
+                            background-color: var(--secondary-color) !important;
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
+
+// Articles Section Styles
+.articles-section {
+    h2 {
+        color: var(--quaternary-color);
+        font-size: $title-font;
+        font-weight: 800;
+    }
+    .swiper {
+        width: 100%;
+        height: 100%;
+        .swiper-slide {
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          .ant-card {
+            background-color: var(--primary-color);
+            border: none;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            height: 24rem;
+            .ant-card-actions {
+                background-color: var(--primary-color);
+                li {
+                    span {
+                        p {
+                            color: var(--quaternary-color);
+                            font-size: x-small;
+                        }
+                    }
+                }
+            }
+            .ant-card-meta-description {color: var(--quaternary-color);}
+            .ant-card-meta-title {color: var(--tertiary-color);}
+        }
+        }
+    }
+      
+}
+ 
+
+// ---------- Login and Register Pages ---------- 
+
+// Login Page Styles
+.login-page {
+    background-color: var(--primary-color);
+    .login-form {
+        box-shadow: 0 0 2px var(--tertiary-color);
+        border-radius: 7px;
+        form {
+            h2 {
+                color: var(--quaternary-color);
+                font-size: $main-font;
+                font-weight: 600;
+            }
+            .ant-input-affix-wrapper {
+                background-color: var(--primary-color);
+                border: 1px solid var(--tertiary-color);
+
+                input {
+                    &::placeholder {
+                        color: var(--secondary-color);
+                    }
+                }
+
+            }
+            .ant-checkbox-label {
+                color: var(--secondary-color);
+            }
+            button {
+                background-color: var(--tertiary-color);
+                margin-bottom: 5px;
+            }
+        }
+    }
+}
+
+// Register Page Styles 
+.register-page {
+    background-color: var(--primary-color);
+    .register-form {
+        box-shadow: 0 0 2px var(--tertiary-color);
+        border-radius: 7px;
+        form {
+            h2 {
+                color: var(--quaternary-color);
+                font-size: $main-font;
+                font-weight: 600;
+            }
+            .ant-form-item-control-input {
+                .ant-input-outlined {
+                    background-color: var(--primary-color);
+                    border: 1px solid var(--tertiary-color);
+                    input {
+                        &::placeholder {
+                            color: var(--secondary-color);
+                        }
+                    }
+                }
+                button {
+                    background-color: var(--tertiary-color);
+                    margin-bottom: 5px;
+                }
+            }
+        }
+    }
+}
+
+
+// Contact Page Styles 
+.contact-page {
+    .contact-form {
+        form {
+            input,
+            textarea {
+                background-color: var(--primary-color);
+                border: 1px solid var(--secondary-color);
+                &:focus,
+                &:hover {
+                    background-color: inherit;
+                }
+            }
+            textarea {
+                height: 8rem;
+            }
+            label {
+                color: var(--tertiary-color) !important;
+                font-size: $sm-font !important;
+            }
+            button {
+                font-size: $base-font;
+                font-weight: 600;
+                background-color: var(--secondary-color);
+            }
+        }
+    }
+    // Information
+    .contact-info {
+        h2 {
+            color: var(--quaternary-color);
+            font-size: $main-font;
+            font-weight: 600;
+        }
+        p {
+            color: var(--tertiary-color);
+            font-size: $base-font;
+        }
+        .social-media {
+            span {color: var(--quaternary-color);}
+        }
+        .ant-list {
+            .ant-list-item-meta-avatar {
+                span {
+                    font-size: 1.5rem;
+                    color: var(--tertiary-color);
+                }
+            }
+            .ant-list-item-meta-content {
+                .ant-list-item-meta-title {
+                    a {
+                        color: var(--quaternary-color);
+                        font-size: $sm-font;
+                    }
+                }
+                .ant-list-item-meta-description {
+                    color: var(--tertiary-color);
+                    font-size: $base-font
+                }
+            }
+        }
+    }
+
+}
+
+// FAQ Page Styles
+.faq-page {
+    .container {
+        .faq-img{
+            background-image: url(../images/faq.png);
+            background-repeat: no-repeat;
+            background-size: contain;
+            background-position: center;
+            opacity: 0.7;
+        }
+        .category-btns {
+            button {
+                background-color: var(--secondary-color);
+                font-size: $sm-font;
+                font-weight: 600;
+                border: none;
+            }
+        }
+        .ant-tabs {
+            border-radius: 6px;
+            padding: 1rem;
+            .ant-tabs-tab-btn {
+                color: var(--quaternary-color);
+                font-size: $card-font;
+                font-weight: 500;
+            }
+        }
+
+        .ant-collapse {
+            border: 2px solid Var(--secondary-color);
+            .ant-collapse-header-text,
+            .ant-collapse-expand-icon {
+                color: var(--tertiary-color);
+            }
+            .ant-collapse-content {
+                background-color: var(--primary-color);
+                color: var(--quaternary-color);
+            }
+        }
+    }
+
+}
+
+.ant-drawer-content{
+    .ham-nav{
+        ul.ham-nav-list{
+            // background-color: red;
+            li{
+                // border: 1px solid var(--quaternary-color);
+                padding: 0.5rem;
+            }
+            hr{
+                color: var(--tertiary-color);
+            }
+        }
+    }
+}
+
+
+
+
+
+
+
+
+
+
+
